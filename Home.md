@@ -25,3 +25,5 @@ Tables in the wiki:
 [abc.com](mailto:abc@gmail.com)
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+
+![image](https://github.com/RagiCR/Technical-Wrtiting/blob/main/pexels-imjimmyqian-2076494.jpg)
