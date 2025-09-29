@@ -1,10 +1,14 @@
+# Table of Contents
+1. [My Topic Title](#heading-1)
+2. [My topic subtitle](#this-a-long-title-for-a-place-to-link-to)
+
 # Heading 1
 
 Here is my text.
 
 ## Heading 2
 
-### Heading 3
+### This a long title for a place to link to
 
 #### Heading 4
 
